@@ -1,0 +1,4 @@
+# This creates the file if it doesn't exist, or appends to it if it does
+Add-Content -Path .gitignore -Value "node_modules/"
+Add-Content -Path .gitignore -Value "dist/"
+Add-Content -Path .gitignore -Value ".env"

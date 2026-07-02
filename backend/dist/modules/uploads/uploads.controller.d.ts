@@ -1,0 +1,11 @@
+import { UploadsService } from './uploads.service';
+export declare class PresignedUrlDto {
+    filename: string;
+    contentType: string;
+    folder?: string;
+}
+export declare class UploadsController {
+    private readonly uploadsService;
+    constructor(uploadsService: UploadsService);
+    getPresignedUrl(body: PresignedUrlDto): unknown;
+}
